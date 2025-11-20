@@ -1,0 +1,36 @@
+[
+{
+    "nome": "JavaScript", 
+    "ano": 1995,
+    "descricao": "O JS é a linguagem da web.",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" 
+},
+
+{
+    "nome": "Python", 
+    "ano": 1991, 
+    "descricao":"O Python é a linguagem da ciências de dados.",   
+    "link": "https://docs.python.org/pt-br/3.14/"
+},
+
+{
+    "nome": "Java",
+    "ano": 1995,
+    "descricao": "Java é uma linguagem de programação orientada a objetos, amplamente utilizada para aplicações corporativas e desenvolvimento Android.",
+    "link": "https://docs.oracle.com/en/java/"
+},
+
+{
+    "nome": "C#",
+    "ano": 2000,
+    "descricao": "C# é uma linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft, ideal para desenvolvimento .NET e jogos com Unity.",
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+},
+
+{
+    "nome": "Go",
+    "ano": 2009,
+    "descricao": "Go (ou Golang) é uma linguagem de programação de código aberto criada pelo Google, focada em performance, concorrência e facilidade de uso.",
+    "link": "https://go.dev/doc/"
+}
+]
